@@ -4,24 +4,29 @@
 	"main": "./src/worker.ts",
 	"compatibility_date": "2026-02-24",
 	"compatibility_flags": ["nodejs_compat"],
+	"kv_namespaces": [
+		{
+			"binding": "SESSION",
+			"id": "a44361de1e92483099791cfd168932e3"
+		}
+	],
 	"d1_databases": [
 		{
 			"binding": "DB",
 			"database_name": "panew",
-			// Run `wrangler d1 create my-emdash-site` and paste the real ID here for deploy
-			"database_id": "3527f7e6-aa15-4e8a-80c9-1f0e52c9b2dd",
-		},
+			"database_id": "3527f7e6-aa15-4e8a-80c9-1f0e52c9b2dd"
+		}
 	],
 	"r2_buckets": [
 		{
 			"binding": "MEDIA",
-			"bucket_name": "pariki","preview_bucket_name": "pariki",
-		},
+			"bucket_name": "pariki",
+			"preview_bucket_name": "pariki"
+		}
 	],
-	// Worker Loader for plugin sandboxing
 	"worker_loaders": [
 		{
-			"binding": "LOADER",
-		},
-	],
+			"binding": "LOADER"
+		}
+	]
 }
